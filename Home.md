@@ -57,7 +57,7 @@ To start the uImage kernel with external RAM, you need to change the bootcmd to 
 
 To restore the default behaviour you may either change the bootcmd to x_boot:
 
-    setenv bootcmd 'run m_boot'
+    setenv bootcmd 'run x_boot'
 
 or reset the whole environment to default settings:
 
