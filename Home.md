@@ -1,5 +1,12 @@
 # U-Boot-2015.01 build instructions
 
+## System requirements
+
+On Ubuntu / Debian machine ensure to install the following packages
+
+    sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib \
+    build-essential chrpath socat libsdl1.2-dev xterm make xsltproc docbook-utils fop dblatex xmlto
+
 ## Fetch the code and create a working branch
 
     git clone https://github.com/baltoboard/u-boot-2015.01.git
